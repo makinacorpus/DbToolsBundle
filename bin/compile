@@ -12,7 +12,7 @@ cp "$ROOTPATH/composer.json" "$ROOTPATH/composer.json.dist"
 
 if [ ! -e "$COMPOSER" ]; then
     echo " ==> Download composer in $COMPOSER"
-    wget --quiet https://getcomposer.org/download/latest-stable/composer.phar -o "$COMPOSER"
+    wget --compression=auto --quiet https://getcomposer.org/download/latest-stable/composer.phar -O "$COMPOSER"
 fi
 
 # Prepare composer, install without depdendencies.
